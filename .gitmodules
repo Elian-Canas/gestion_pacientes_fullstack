@@ -1,0 +1,6 @@
+[submodule "frontend_pacientes"]
+	path = frontend_pacientes
+	url = https://github.com/Elian-Canas/frontend_pacientes.git
+[submodule "backend_pacientes"]
+	path = backend_pacientes
+	url = https://github.com/Elian-Canas/backend_pacientes.git
